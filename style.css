@@ -1,0 +1,114 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container-fluid{
+    display: flex;
+}
+
+.meDown{
+    height: 5rem ;
+    color: white;
+    background-color: #DB0007;
+    margin-left: 20px;
+    font-weight: 700;
+    width: 200px;
+}
+
+
+
+.line{
+    height: 2pc;
+    border: 1px solid #2B2B2B;
+    
+    margin-top: 50px;
+}
+
+.offer{
+    margin-top: 50px;
+    font-size: large;
+}
+
+.account{
+    margin-top: 50px;
+    margin-left: 40px;
+}
+
+.shadow{
+    height: 160px;
+}
+
+.me-5{
+    margin-left: 700px;
+}
+
+.text-me:hover{
+    color:red;
+    background-color: #FFEEC2;
+}
+
+
+
+.text-me{
+    background-color:#FFEEC2;
+    color: red;
+    font-size: large;
+    font-weight:300;
+}
+
+.logo-M{
+    margin-top: 100px;
+    margin-left: 200px;
+}
+
+.call{
+    justify-content: center;
+    margin-left: 100px;
+}
+
+.card-greet{
+    margin-right: 100px;
+    width: 1450px;
+    margin-top: 3rem;
+}
+
+.view{
+    align-items: center;
+    height: 40px;
+    width: 150px;
+    margin-top: 30px;
+    margin-left: 00px;
+    font-size: large;
+    background-color: #DB0007;
+}
+
+span{
+    font-size: 30px;
+    font-weight: 600;
+    color: black;
+}
+
+.red-txt{
+    color: #DB0007;
+}
+
+.code{
+    margin-left: 300px;
+}
+
+.codem{
+    margin-left: 250px;
+    justify-content: center;
+}
+
+.footer-text{
+    color: #ff0008;
+    margin-right: 300px;
+}
+
+.bttn{
+    background-color: #000000;
+}
