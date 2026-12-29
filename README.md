@@ -4,11 +4,11 @@ A responsive McDonald's restaurant webpage inspired by the official McDonald's w
 
 ## 🌐 Live Demo
 
-🔗 **Live Website:** https://github.com/shiv9712/McDonald-s
+🔗 **Live Website:**  https://mcdonald-cyan.vercel.app/
 
 ## 💻 GitHub Repository
 
-🔗 **GitHub:** [View Source Code](https://github.com/shiv9712/McDonald-s)
+🔗 **GitHub:**https://github.com/shiv9712/McDonald-s
 
 ## ✨ Features
 
